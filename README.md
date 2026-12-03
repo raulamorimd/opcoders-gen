@@ -1,2 +1,2 @@
 # opcoders-gen
-Repositório do projeto OpCoders Generator
+Framework multiagente para geração automatizada de questões no opCoders Judge (PIBIC/UFOP)
